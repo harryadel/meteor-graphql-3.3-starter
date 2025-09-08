@@ -1,0 +1,37 @@
+{
+  "name": "@swydo/apollo-link-ddp",
+  "version": "4.0.2",
+  "description": "Apollo Link using DDP",
+  "main": "src/index.js",
+  "browser": "dist/index.js",
+  "devDependencies": {
+    "@babel/cli": "^7.23.0",
+    "@babel/plugin-proposal-object-rest-spread": "^7.20.7",
+    "@babel/preset-env": "^7.23.0"
+  },
+  "peerDependencies": {
+    "@apollo/client": "^3.0.0",
+    "@graphql-tools/schema": "^9.0.0"
+  },
+  "scripts": {
+    "build": "@babel/cli src --out-dir dist",
+    "prepublish": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Swydo/ddp-apollo.git"
+  },
+  "keywords": [
+    "apollo",
+    "graphql",
+    "link",
+    "ddp"
+  ],
+  "author": "Swydo",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Swydo/ddp-apollo/issues"
+  },
+  "homepage": "https://github.com/Swydo/ddp-apollo#readme"
+}
